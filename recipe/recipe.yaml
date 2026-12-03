@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.6.0"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/globato/globato-${{ version }}.tar.gz
-  sha256: 4f92bd5ae0dd7caa5c0c3a3496044c10ce3c6416d7f1f7d77e7eac23da9c6cf6
+  sha256: 99712a2cbe9efe56df0ae0c83a1c7eb89b259118b195b755dcf59f3094a1d5f9
 
 build:
   number: 0
