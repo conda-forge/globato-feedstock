@@ -52,6 +52,8 @@ requirements:
     - libgdal-hdf5
     - gmt
     - pygmt
+    - Pillow >=10.1.0
+    - filelock >=3.12.4
 
 tests:
   - python:
