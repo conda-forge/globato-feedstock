@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.1"
+  version: "0.6.2"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/globato/globato-${{ version }}.tar.gz
-  sha256: 0dd5b422be8230717d512859ed9ef3b257f8535a27e95a4540f20a0cb28fb4b6
+  sha256: 23aa3bff8510cd9df529e647e8b43d4db948db85ac09727d4a6a19772da6ae4c
 
 build:
   number: 0
@@ -52,6 +52,8 @@ requirements:
     - libgdal-hdf5
     - gmt
     - pygmt
+    - Pillow >=10.1.0
+    - filelock >=3.12.4
 
 tests:
   - python:
